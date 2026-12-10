@@ -135,9 +135,9 @@ placeholders.
 ==============================================================================
 ndxer related scope for example.com
   Added 2 domains ndxer links to the same owner (2 subject), listed with all selected sources:
-    1 share mx_host mx1.example.com + verify_token example-site-verification=Q2xhdWRlIGV4YW1wbGUgdG9rZW4
+    1 share mx_host mx1.example.com + verify_token example-site-verification=0a1b2c3d4e5f6a7b8c9d0e1f2a3
       example.net
-    1 share verify_token example-site-verification=Q2xhdWRlIGV4YW1wbGUgdG9rZW4
+    1 share verify_token example-site-verification=0a1b2c3d4e5f6a7b8c9d0e1f2a3
       example.org
   NOT added: 12 review domains (weaker evidence of the same owner). Include them with: -ndxer-related-classes subject,review
   NOT added: 4 shared signals belong to infrastructure providers, not to the subject; never added.
@@ -170,7 +170,7 @@ hostnames for pipes.
 With `-oJ`, hosts under an added domain carry four extra fields:
 
 ```json
-{"host":"api.example.net","input":"example.net","source":"ndxer","ndxer_seed":"example.com","ndxer_class":"subject","ndxer_why":"Shares the verification token example-site-verification=Q2xhdWRlIGV4YW1wbGUgdG9rZW4, issued to one account.","ndxer_evidence":[{"kind":"mx_host","key":"mx1.example.com","n":7},{"kind":"verify_token","key":"example-site-verification=Q2xhdWRlIGV4YW1wbGUgdG9rZW4","n":9}]}
+{"host":"api.example.net","input":"example.net","source":"ndxer","ndxer_seed":"example.com","ndxer_class":"subject","ndxer_why":"Shares the verification token example-site-verification=0a1b2c3d4e5f6a7b8c9d0e1f2a3, issued to one account.","ndxer_evidence":[{"kind":"mx_host","key":"mx1.example.com","n":7},{"kind":"verify_token","key":"example-site-verification=0a1b2c3d4e5f6a7b8c9d0e1f2a3","n":9}]}
 ```
 
 - `ndxer_seed`: the domain you asked for, which led to this host.
